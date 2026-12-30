@@ -1,16 +1,36 @@
-## Hi there 👋
+💫 About Me:
+Hi there, I’m Suphi Ahsan! 👋
 
-<!--
-**ahsansuphi/ahsansuphi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+WordPress Website Designer & Developer
 
-Here are some ideas to get you started:
+I design and develop modern, responsive, and user-friendly websites that help businesses and individuals establish a strong online presence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I specialize in WordPress website development, Elementor customization, and WooCommerce solutions, focusing on clean design, performance, and user experience.
+
+🌐 Portfolio: ahsansuphi.com
+
+👨‍💻 About Me
+
+💼 WordPress Website Designer & Developer
+
+🌱 Continuously learning modern web technologies
+
+🎨 Interested in UI/UX design and website optimization
+
+🛒 Experienced in WordPress and WooCommerce website solutions
+
+🤝 Open to freelance projects and collaboration
+
+📍 Based in Bangladesh
+
+🌐 Socials:
+Behance Facebook LinkedIn Pinterest Reddit X [Mastodon](https://mastodon.social/@Suphi Ahsan) email
+
+💻 Tech Stack:
+HTML5 PHP JavaScript CSS3 WordPress Next JS React Laravel Apache MySQL Canva Adobe Audition Adobe Photoshop Adobe Illustrator Adobe After Effects Adobe Premiere Pro
+
+📊 GitHub Stats:
+
+
+
+
